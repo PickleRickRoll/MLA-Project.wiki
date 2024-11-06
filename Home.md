@@ -1,4 +1,4 @@
-# Projet de Machine Learning Avancé groupe 1
+# Projet de Machine Learning Avancé groupe 2
 
 ## Présentation de l'article
 
